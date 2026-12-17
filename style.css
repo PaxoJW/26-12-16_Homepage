@@ -106,9 +106,21 @@ div.project {
     margin-bottom: 5%;
 }
 
-div.project > img {
-    width:100%;
+div.project div.proj-img {
+    width: 300px;
+    height:200px;
+    overflow: hidden;
 }
+
+div.project div.proj-img img{
+    width:300px;
+    
+}
+
+div.project div.proj-4 img{
+    margin-top: -70px;
+}
+
 
 div.project-desc {
     display: flex;
