@@ -95,9 +95,38 @@ div.projects {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    gap: 5%;
 }
 
 
 div.project {
-    width: 250px;
+    width: 300px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    margin-bottom: 5%;
+}
+
+div.project > img {
+    width:100%;
+}
+
+div.project-desc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 2%;
+}
+
+span.proj-links {
+    display: flex;
+    align-items: center;
+}
+
+div.project-desc > .proj-links *{
+    width: 50px;
+}
+
+div.project-desc>p{
+    width:100%;
+    text-align: justify;
 }
