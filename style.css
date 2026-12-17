@@ -87,9 +87,8 @@ div.about-me-content div.icons i{
     width: 50vw;
 }
 
-main>h2 {
-    display: block;
-    margin:auto;
+main h2 {
+    text-align: center;
 }
 
 div.projects {
@@ -97,6 +96,7 @@ div.projects {
     flex-wrap: wrap;
     justify-content: center;
 }
+
 
 div.project {
     width: 250px;
